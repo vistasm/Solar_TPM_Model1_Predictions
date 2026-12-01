@@ -2,18 +2,18 @@
   "model_name": "Model 1 (Sniper)",
   "model_version": "v3.0.17",
   "prediction_window": "[06:00 UTC D+1, 06:00 UTC D+2)",
-  "training_date": "2026-09-01",
-  "training_start_utc": "2026-09-01T05:00:04.997896",
+  "training_date": "2026-12-01",
+  "training_start_utc": "2026-12-01T05:00:06.466487",
   "training_environment": "Python 3.12.3, torch 2.10.0+cu128, numpy 2.4.2",
   "all_checkpoints_passed": true,
   "gap_repair": {
     "definitive_sharp_lookback_days": 90,
-    "definitive_sharp_rows_fetched": 843,
-    "definitive_sharp_net_new_rows": 216,
+    "definitive_sharp_rows_fetched": 762,
+    "definitive_sharp_net_new_rows": 5,
     "definitive_sharp_max_gap_days": 29,
     "donki_lookback_days": 30,
-    "donki_flares_fetched": 21,
-    "donki_net_new_flares": 1,
+    "donki_flares_fetched": 22,
+    "donki_net_new_flares": 0,
     "donki_max_gap_days": 389
   },
   "tiers": {
@@ -67,14 +67,14 @@
         "last_severity_global"
       ],
       "artifacts": {
-        "scaler.pkl": "sha256:bd841637a38eecab07698a963ad21cb1bcf009cebc35ec8ad9ff02b57ff91c4e",
-        "imputation_medians.json": "sha256:ee2cdcd7eebec0e3650ed99ad4725381a974fcdb536319785fad2eb6daebaf7c",
-        "threshold_config.json": "sha256:e440d233250c00dc8bf793990f2d3080a1f53d20e575d6393a82bc79700df3d9",
-        "model.pkl": "sha256:e6d073c7d420029bf488c4dac272c98978f46bb5d1104f61ee7a6bb78802e155",
+        "scaler.pkl": "sha256:47a81970383f0f348c04baaf769d45e494be36707f1d7b97937e2bc226cc34d2",
+        "imputation_medians.json": "sha256:109247667c1b76b1b878cd298a8e48ba2334a5eb0f9911bfee55cb538a885fb3",
+        "threshold_config.json": "sha256:8baff6df4d6fe0ad5ec6d0a8842e7dcd8b20384109ccac489cb1c696448fa7fe",
+        "model.pkl": "sha256:b90429caaa9419959e4654efb704281d9e81941354e02c5df9cbb711974111bf",
         "garden_fit_stats.json": "sha256:a916547d7b3aceb6da8051a7be8c5016120c7c98bf50fab119677707df8b95a9"
       },
-      "train_events": 1009,
-      "train_samples": 27371
+      "train_events": 1024,
+      "train_samples": 27932
     },
     "M5_plus": {
       "features": "Garden+Persist",
@@ -126,15 +126,15 @@
         "last_severity_global"
       ],
       "artifacts": {
-        "tpm_delta_model.pkl": "sha256:b74cb0dd32c856a472dc9cb698a35b2e170150cd5cf369c59ed1354a9f69bf0e",
-        "scaler.pkl": "sha256:bd841637a38eecab07698a963ad21cb1bcf009cebc35ec8ad9ff02b57ff91c4e",
-        "imputation_medians.json": "sha256:ee2cdcd7eebec0e3650ed99ad4725381a974fcdb536319785fad2eb6daebaf7c",
-        "threshold_config.json": "sha256:61a2811d60b1d16d27af1912d28f6c328f444097200519451488aa19f517e96d",
-        "model.pkl": "sha256:49eb0ebf49103546d11141bfc60718b2addb6be91f00724018017aba3585b064",
+        "tpm_delta_model.pkl": "sha256:3fce522acd75ff8e6df151dc4852208380749bfd28495d0c1437debf75bde20c",
+        "scaler.pkl": "sha256:47a81970383f0f348c04baaf769d45e494be36707f1d7b97937e2bc226cc34d2",
+        "imputation_medians.json": "sha256:109247667c1b76b1b878cd298a8e48ba2334a5eb0f9911bfee55cb538a885fb3",
+        "threshold_config.json": "sha256:a9fadf87d0fc69aebb890b6a4e5b124b04980430db0ea1fe86dddeb3ba1420d5",
+        "model.pkl": "sha256:cecedd1904f99be2820eaa1a653ae6deb7accc41df727ff55cdd9afa4d5bd648",
         "garden_fit_stats.json": "sha256:a916547d7b3aceb6da8051a7be8c5016120c7c98bf50fab119677707df8b95a9"
       },
-      "train_events": 251,
-      "train_samples": 27371
+      "train_events": 255,
+      "train_samples": 27932
     },
     "X_plus": {
       "features": "Combined+Persist",
@@ -222,20 +222,20 @@
         "last_severity_global"
       ],
       "artifacts": {
-        "scaler.pkl": "sha256:c5f8e965b44a5cb0d6282ba133f6bb0b1a585b0e78218c2e3d328650cea83cea",
-        "imputation_medians.json": "sha256:52db4d0e859d08af566662d2ea0912b7bd5b51066fc9ad4bcfa448b7a12ebcaf",
-        "model.pt": "sha256:330e4ddcddaa51af154da8e0554e4c941013cda55447d2af32cd1c7eca8612f7",
-        "threshold_config.json": "sha256:4489ee2440def880f1ffc4a0087f7f08fa45bce983e8494e5eeb4c3863529114",
+        "scaler.pkl": "sha256:0b9d36f532311aace9b6e4808f636033bf632b8ac26536a90e0b442f8f9a02d5",
+        "imputation_medians.json": "sha256:80d1514729d609f22cf5fbe51a2459f96996e44b0af47dba46561250e92f3121",
+        "model.pt": "sha256:f8db5d1cc6bf9523a65b7fded0f22fac59b9d9beedb4db3f0193dbee1681f9b7",
+        "threshold_config.json": "sha256:d5e09d1dc8b5357c0fb278d2cac622a8bad92072946c1afae2d88026254e4bd7",
         "garden_fit_stats.json": "sha256:a916547d7b3aceb6da8051a7be8c5016120c7c98bf50fab119677707df8b95a9",
         "architecture.json": "sha256:731fd012beabf06fb2e328a3c96e998ea354f298df98d5f29a4356b42c08b1ab"
       },
       "train_events": 114,
-      "train_samples": 27371
+      "train_samples": 27932
     }
   },
   "data_hashes": {
-    "SHARP_MASTER_DAILY": "sha256:7e9fdf8d0ca23b2e9819e2deb5ea3a437634683b68a1f9422b55c6a3bd22b781",
-    "UNIFIED_MASTER": "sha256:3ccd5edfd69d50c6712d888861113f00b1ece6ef87752936208932b72b688380"
+    "SHARP_MASTER_DAILY": "sha256:abf2a14d2ea14a1abc2cfaaaa90520e632e0ba2dbe3c0d0030510eacb0fe5daa",
+    "UNIFIED_MASTER": "sha256:d65f16807f0dc1313c5ac6469b0989b9e13f6ff668d18305c31f6c11b2fd0f5d"
   },
-  "training_duration_seconds": 16.093328
+  "training_duration_seconds": 22.611319
 }
