@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_at": "2026-12-16T05:50:21Z",
+    "generated_at": "2026-12-17T05:50:21Z",
     "model_name": "Model 1 (Sniper)",
     "model_version": "v3.0.17",
     "windows": [
@@ -38,9 +38,9 @@
     },
     "date_range": {
       "start": "2026-03-10",
-      "end": "2026-12-12"
+      "end": "2026-12-13"
     },
-    "n_days_verified": 278
+    "n_days_verified": 279
   },
   "summary": {
     "M_plus": {
