@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_at": "2026-12-28T05:50:22Z",
+    "generated_at": "2026-12-29T05:50:19Z",
     "model_name": "Model 1 (Sniper)",
     "model_version": "v3.0.17",
     "windows": [
@@ -38,9 +38,9 @@
     },
     "date_range": {
       "start": "2026-03-10",
-      "end": "2026-12-23"
+      "end": "2026-12-25"
     },
-    "n_days_verified": 287
+    "n_days_verified": 288
   },
   "summary": {
     "M_plus": {
@@ -48,7 +48,7 @@
       "recall": 0.0,
       "f1_score": 0,
       "lift": 0,
-      "alert_rate": 0.125,
+      "alert_rate": 0.0833,
       "n_predictions_30d": 24,
       "n_events_30d": 1
     },
@@ -78,7 +78,7 @@
           "hits": 0,
           "false_alarms": 0,
           "misses": 0,
-          "true_negatives": 1
+          "true_negatives": 2
         },
         "metrics": {
           "precision": 0,
@@ -89,7 +89,7 @@
           "alert_rate": 0.0
         },
         "totals": {
-          "n_predictions": 1,
+          "n_predictions": 2,
           "n_events": 0,
           "base_rate": 0.0
         },
@@ -103,7 +103,7 @@
           "hits": 0,
           "false_alarms": 0,
           "misses": 0,
-          "true_negatives": 1
+          "true_negatives": 2
         },
         "metrics": {
           "precision": 0,
@@ -114,7 +114,7 @@
           "alert_rate": 0.0
         },
         "totals": {
-          "n_predictions": 1,
+          "n_predictions": 2,
           "n_events": 0,
           "base_rate": 0.0
         },
@@ -128,7 +128,7 @@
           "hits": 0,
           "false_alarms": 0,
           "misses": 0,
-          "true_negatives": 1
+          "true_negatives": 2
         },
         "metrics": {
           "precision": 0,
@@ -139,7 +139,7 @@
           "alert_rate": 0.0
         },
         "totals": {
-          "n_predictions": 1,
+          "n_predictions": 2,
           "n_events": 0,
           "base_rate": 0.0
         },
@@ -153,17 +153,17 @@
       "M_plus": {
         "confusion_matrix": {
           "hits": 0,
-          "false_alarms": 3,
+          "false_alarms": 2,
           "misses": 1,
-          "true_negatives": 20
+          "true_negatives": 21
         },
         "metrics": {
           "precision": 0.0,
           "recall": 0.0,
           "f1_score": 0,
-          "far": 0.1304,
+          "far": 0.087,
           "lift": 0,
-          "alert_rate": 0.125
+          "alert_rate": 0.0833
         },
         "totals": {
           "n_predictions": 24,
